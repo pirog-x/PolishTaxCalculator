@@ -1,0 +1,34 @@
+# Ignore IDE and environment files
+.idea/
+*.iml
+
+# Python virtual environment
+.venv/
+venv/
+
+# Kotlin/Java build outputs (if any)
+build/
+out/
+.gradle/
+
+# Generated documentation site
+site/
+
+# OS-specific files
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
+*.pyc
+__pycache__/
+
+# Binary files
+*.class
+*.jar
+*.so
+*.dll
+*.exe
+
+# Project memory folder
+memory/
